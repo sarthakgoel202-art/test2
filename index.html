@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Arora Dental – Dr. Hemant Arora | Micro-Endodontist & Cosmetic Dentist, Gurugram</title>
+<meta name="description" content="Arora's Dental Hub – Sector 38, Gurugram. Dr. Hemant Arora, BDS MDS, Micro-Endodontist. Rated 4.7★ on Google & JustDial. Book today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:#00b4a2;--teal2:#009688;--teal3:#e0f7f5;--teal4:#b2ebe6;
+  --mint:#f0faf9;--dark:#0a1f1e;--dark2:#112827;
+  --text:#1a2e2d;--gray:#5e7572;--lgray:#94b0ae;--light:#d8eeec;
+  --white:#fff;--off:#f5fafa;--gold:#f59e0b;
+  --r:18px;--sh:0 12px 48px rgba(0,40,38,.09);--sh2:0 24px 80px rgba(0,40,38,.14)
+}
+html{scroll-behavior:smooth}
+body{font-family:'Sora',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:#f0fafa}::-webkit-scrollbar-thumb{background:var(--teal);border-radius:3px}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:rgba(255,255,255,.96);backdrop-filter:blur(18px);border-bottom:1px solid rgba(0,180,162,.12);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 4px 32px rgba(0,40,38,.1)}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo-mark{width:40px;height:40px;background:linear-gradient(135deg,var(--teal),#00ceba);border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,180,162,.35)}
+.logo-mark svg{width:22px;fill:white}
+.logo-name{font-family:'Fraunces',serif;font-size:1.45rem;font-weight:700;color:var(--dark);letter-spacing:-.02em}
+.logo-name span{color:var(--teal)}
+.logo-tagline{font-size:.62rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--lgray);margin-top:-2px}
+.nav-links{display:flex;align-items:center;gap:30px;list-style:none}
+.nav-links a{font-size:.86rem;font-weight:600;color:var(--gray);text-decoration:none;transition:color .2s;letter-spacing:.01em}
+.nav-links a:hover{color:var(--teal)}
+.nav-book{background:var(--teal)!important;color:white!important;padding:10px 22px!important;border-radius:50px;box-shadow:0 4px 14px rgba(0,180,162,.3);transition:all .2s!important}
+.nav-book:hover{background:var(--teal2)!important;transform:translateY(-1px);box-shadow:0 8px 22px rgba(0,180,162,.4)!important}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;border:none;background:none;padding:4px}
+.ham span{width:23px;height:2px;background:var(--dark);border-radius:2px;display:block;transition:.3s}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden;padding-top:68px}
+.hero-left{display:flex;flex-direction:column;justify-content:center;padding:80px 5% 80px 6%;position:relative;z-index:2;background:var(--dark)}
+.hero-right{position:relative;overflow:hidden}
+.hero-right-img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform 8s ease}
+.hero-right:hover .hero-right-img{transform:scale(1.04)}
+.hero-right-overlay{position:absolute;inset:0;background:linear-gradient(90deg,var(--dark) 0%,transparent 35%)}
+.hero-chip{display:inline-flex;align-items:center;gap:9px;background:rgba(0,180,162,.15);border:1px solid rgba(0,180,162,.3);color:#5ff5e8;padding:8px 18px;border-radius:50px;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px;width:fit-content}
+.hero-chip-dot{width:7px;height:7px;background:#4ade80;border-radius:50%;box-shadow:0 0 0 3px rgba(74,222,128,.25);animation:pulse-dot 2s infinite;flex-shrink:0}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(2.6rem,4.2vw,4.6rem);font-weight:700;line-height:1.06;color:white;letter-spacing:-.03em;margin-bottom:22px}
+.hero h1 em{font-style:italic;color:var(--teal)}
+.hero-sub{font-size:.98rem;line-height:1.82;color:rgba(255,255,255,.54);max-width:480px;margin-bottom:40px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px}
+.btn-teal{display:inline-flex;align-items:center;gap:9px;background:var(--teal);color:white;padding:15px 30px;border-radius:50px;font-size:.93rem;font-weight:700;text-decoration:none;border:none;cursor:pointer;transition:all .25s;box-shadow:0 6px 24px rgba(0,180,162,.4);letter-spacing:.01em;font-family:'Sora',sans-serif}
+.btn-teal:hover{background:var(--teal2);transform:translateY(-2px);box-shadow:0 10px 32px rgba(0,180,162,.5)}
+.btn-ghost{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.2);color:white;padding:14px 28px;border-radius:50px;font-size:.93rem;font-weight:600;text-decoration:none;transition:all .25s;backdrop-filter:blur(8px);letter-spacing:.01em}
+.btn-ghost:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.4);transform:translateY(-2px)}
+.hero-trust{display:flex;flex-wrap:wrap;gap:22px}
+.trust-pill{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:50px;padding:9px 16px}
+.trust-pill svg{width:15px;stroke:#4ade80;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.trust-pill span{font-size:.78rem;color:rgba(255,255,255,.65);font-weight:600}
+.hero-float-cards{position:absolute;bottom:36px;left:5%;display:flex;gap:12px;z-index:3}
+.hfc{background:rgba(0,20,20,.7);backdrop-filter:blur(16px);border:1px solid rgba(0,180,162,.25);border-radius:14px;padding:14px 18px;min-width:140px}
+.hfc-val{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:700;color:white;line-height:1}
+.hfc-lbl{font-size:.7rem;color:rgba(255,255,255,.5);margin-top:3px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+
+/* ── RATINGS BAND ── */
+.ratings-band{background:var(--teal);padding:24px 5%;display:flex;align-items:center;justify-content:center;gap:0;overflow:hidden;position:relative}
+.ratings-band::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 40% 100% at 50% 50%,rgba(255,255,255,.08) 0%,transparent 100%)}
+.rb-items{display:flex;align-items:center;gap:40px;flex-wrap:wrap;justify-content:center}
+.rb-item{display:flex;align-items:center;gap:14px;color:white}
+.rb-divider{width:1px;height:40px;background:rgba(255,255,255,.25)}
+.rb-platform{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:2px}
+.rb-stars{display:flex;gap:3px;margin-bottom:2px}
+.rb-stars span{color:#fde68a;font-size:.85rem}
+.rb-score{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;line-height:1}
+.rb-count{font-size:.72rem;opacity:.7;font-weight:600}
+.rb-icon{width:34px;height:34px;background:rgba(255,255,255,.18);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.rb-icon svg{width:18px}
+
+/* ── SCROLL MARQUEE ── */
+.marquee-band{background:var(--off);border-top:1px solid var(--light);border-bottom:1px solid var(--light);padding:16px 0;overflow:hidden;position:relative}
+.marquee-track{display:flex;width:max-content;animation:marquee 28s linear infinite}
+.marquee-item{display:flex;align-items:center;gap:10px;padding:0 36px;white-space:nowrap;font-size:.82rem;font-weight:700;color:var(--gray);letter-spacing:.03em;text-transform:uppercase}
+.marquee-item svg{width:16px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.marquee-dot{width:5px;height:5px;background:var(--teal);border-radius:50%;flex-shrink:0}
+
+/* ── SECTION COMMONS ── */
+section{padding:96px 5%}
+.section-eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.73rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.section-eyebrow::before{content:'';width:22px;height:2px;background:var(--teal);border-radius:2px;display:block}
+.section-h{font-family:'Fraunces',serif;font-size:clamp(1.9rem,2.8vw,2.9rem);font-weight:700;color:var(--dark);line-height:1.16;letter-spacing:-.025em;margin-bottom:16px}
+.section-p{font-size:.97rem;color:var(--gray);line-height:1.78;max-width:510px}
+
+/* ── WHY US STRIP ── */
+.why-section{background:var(--dark);padding:72px 5%}
+.why-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;border-radius:24px;overflow:hidden}
+.why-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);padding:40px 32px;transition:background .3s;cursor:default}
+.why-card:hover{background:rgba(0,180,162,.12)}
+.why-icon{width:52px;height:52px;background:rgba(0,180,162,.15);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.why-icon svg{width:26px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.why-card h3{font-size:1rem;font-weight:700;color:white;margin-bottom:10px}
+.why-card p{font-size:.84rem;color:rgba(255,255,255,.5);line-height:1.72}
+
+/* ── SERVICES ── */
+.services-section{background:var(--off)}
+.services-head{max-width:620px;margin-bottom:56px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:white;border-radius:22px;overflow:hidden;border:1.5px solid var(--light);transition:all .35s;cursor:default;position:relative}
+.svc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),#4dd6ca);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc:hover{box-shadow:var(--sh2);transform:translateY(-6px);border-color:var(--teal4)}
+.svc:hover::after{transform:scaleX(1)}
+.svc-img{height:180px;overflow:hidden;position:relative}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.svc:hover .svc-img img{transform:scale(1.07)}
+.svc-badge{position:absolute;top:14px;left:14px;background:var(--teal);color:white;font-size:.68rem;font-weight:800;padding:5px 12px;border-radius:50px;letter-spacing:.06em;text-transform:uppercase}
+.svc-body{padding:28px}
+.svc-icon{width:46px;height:46px;background:var(--teal3);border-radius:13px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc-icon svg{width:22px;stroke:var(--teal);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:1.02rem;font-weight:700;color:var(--dark);margin-bottom:9px}
+.svc p{font-size:.85rem;color:var(--gray);line-height:1.68}
+.svc-link{display:inline-flex;align-items:center;gap:7px;margin-top:18px;font-size:.82rem;font-weight:700;color:var(--teal);text-decoration:none}
+.svc-link svg{width:14px;stroke:currentColor;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.svc-link:hover svg{transform:translateX(4px)}
+
+/* ── PHOTO STRIP ── */
+.photo-strip{padding:0;overflow:hidden}
+.photo-strip-inner{display:grid;grid-template-columns:repeat(5,1fr);height:320px}
+.ps-item{overflow:hidden;position:relative}
+.ps-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.ps-item:hover img{transform:scale(1.1)}
+.ps-label{position:absolute;inset:0;display:flex;align-items:flex-end;padding:16px;background:linear-gradient(0deg,rgba(10,31,30,.75) 0%,transparent 55%);opacity:0;transition:opacity .3s}
+.ps-item:hover .ps-label{opacity:1}
+.ps-label span{font-size:.75rem;font-weight:700;color:white;text-transform:uppercase;letter-spacing:.07em}
+
+/* ── DOCTOR ── */
+.doctor-section{background:white;overflow:hidden}
+.doctor-inner{display:grid;grid-template-columns:1fr 1.05fr;gap:0;min-height:640px}
+.doc-photo-side{position:relative;overflow:hidden}
+.doc-photo-side img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.doc-photo-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(10,31,30,.85) 100%)}
+.doc-creds-overlay{position:absolute;bottom:0;left:0;right:0;padding:32px;z-index:2}
+.doc-creds-overlay h3{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;color:white;margin-bottom:6px}
+.doc-creds-overlay span{font-size:.82rem;color:rgba(255,255,255,.65);font-weight:500}
+.doc-chip-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.doc-chip{background:rgba(0,180,162,.25);border:1px solid rgba(0,180,162,.4);color:#5ff5e8;padding:5px 14px;border-radius:50px;font-size:.74rem;font-weight:700}
+.doc-floating-badge{position:absolute;top:28px;right:-12px;background:white;border-radius:16px;padding:14px 18px;box-shadow:var(--sh2);display:flex;align-items:center;gap:12px;z-index:3;min-width:175px}
+.dfb-icon{width:40px;height:40px;background:var(--teal3);border-radius:11px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.dfb-icon svg{width:20px;stroke:var(--teal);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.dfb-text strong{display:block;font-size:.98rem;font-weight:700;color:var(--dark)}
+.dfb-text span{font-size:.72rem;color:var(--gray)}
+.reg-pill{position:absolute;bottom:120px;right:-12px;background:var(--teal);border-radius:14px;padding:10px 16px;font-size:.72rem;color:white;font-weight:800;text-align:center;line-height:1.45;box-shadow:0 6px 20px rgba(0,180,162,.4);z-index:3;letter-spacing:.04em;text-transform:uppercase}
+.doc-info-side{padding:72px 64px;display:flex;flex-direction:column;justify-content:center}
+.doc-bio{font-size:.95rem;color:var(--gray);line-height:1.84;margin-bottom:28px}
+.doc-stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:36px}
+.dstat{background:var(--off);border:1.5px solid var(--light);border-radius:16px;padding:20px 16px;text-align:center;transition:all .2s}
+.dstat:hover{border-color:var(--teal4);background:var(--teal3)}
+.dstat-val{font-family:'Fraunces',serif;font-size:1.7rem;font-weight:700;color:var(--teal);line-height:1;margin-bottom:4px}
+.dstat-lbl{font-size:.72rem;font-weight:700;color:var(--gray);letter-spacing:.04em;text-transform:uppercase}
+.doc-chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:32px}
+.dchip{background:var(--teal3);color:var(--teal2);padding:7px 16px;border-radius:50px;font-size:.78rem;font-weight:700;border:1.5px solid var(--teal4)}
+
+/* ── MICRO-ENDO SPLIT ── */
+.micro-section{background:var(--dark);overflow:hidden;padding:0}
+.micro-inner{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.micro-img{position:relative;overflow:hidden}
+.micro-img img{width:100%;height:100%;object-fit:cover;filter:brightness(.75) saturate(.9)}
+.micro-img-overlay{position:absolute;inset:0;background:linear-gradient(90deg,transparent 40%,var(--dark) 100%)}
+.micro-content{padding:72px 64px;display:flex;flex-direction:column;justify-content:center}
+.micro-content .section-eyebrow{color:var(--teal)}
+.micro-content .section-h{color:white}
+.micro-content .section-p{color:rgba(255,255,255,.55);max-width:440px;margin-bottom:36px}
+.micro-pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.mpill{background:rgba(0,180,162,.12);border:1px solid rgba(0,180,162,.25);color:#7eeee8;padding:9px 20px;border-radius:50px;font-size:.81rem;font-weight:600}
+.micro-stats{display:flex;gap:32px;flex-wrap:wrap;padding:28px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px}
+.mstat{display:flex;flex-direction:column}
+.mstat-val{font-family:'Fraunces',serif;font-size:2rem;font-weight:700;color:white;line-height:1}
+.mstat-lbl{font-size:.72rem;color:rgba(255,255,255,.5);margin-top:3px;font-weight:600;letter-spacing:.03em}
+
+/* ── EDUCATION TIMELINE ── */
+.edu-section{background:var(--off)}
+.edu-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.timeline{display:flex;flex-direction:column}
+.tl-item{display:flex;gap:22px;padding-bottom:40px;position:relative}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:'';position:absolute;left:19px;top:44px;bottom:0;width:2px;background:linear-gradient(180deg,var(--teal4) 0%,transparent 100%)}
+.tl-item:last-child::before{display:none}
+.tl-dot{width:42px;height:42px;border-radius:50%;background:var(--teal3);border:2.5px solid var(--teal);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 0 0 5px rgba(0,180,162,.1)}
+.tl-dot svg{width:18px;stroke:var(--teal);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tl-year{font-size:.72rem;font-weight:800;color:var(--teal);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.tl-title{font-size:.97rem;font-weight:700;color:var(--dark);margin-bottom:5px}
+.tl-sub{font-size:.84rem;color:var(--gray);line-height:1.65}
+.tl-content{padding-top:9px}
+.mem-cards{display:flex;flex-direction:column;gap:13px;margin-top:28px}
+.mem-card{display:flex;align-items:center;gap:16px;background:white;border:1.5px solid var(--light);border-radius:15px;padding:18px 20px;transition:all .2s}
+.mem-card:hover{border-color:var(--teal4);background:var(--teal3)}
+.mem-card-icon{width:42px;height:42px;background:var(--teal3);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.mem-card-icon svg{width:20px;stroke:var(--teal);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.mem-card-text{font-size:.86rem;font-weight:700;color:var(--dark)}
+.mem-card-text span{display:block;font-size:.75rem;color:var(--gray);font-weight:400;margin-top:2px}
+
+/* ── PHOTO GALLERY ── */
+.gallery-section{background:var(--dark);padding:80px 5%}
+.gallery-head{margin-bottom:44px}
+.gallery-head .section-eyebrow{color:var(--teal)}
+.gallery-head .section-h{color:white}
+.gallery-head .section-p{color:rgba(255,255,255,.5)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:220px 200px;gap:14px}
+.gal{border-radius:18px;overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.gal:hover img{transform:scale(1.09)}
+.gal.span2{grid-column:span 2}
+.gal.tall{grid-row:span 2}
+.gal-hover{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,40,38,.8) 0%,transparent 55%);display:flex;align-items:flex-end;padding:16px;opacity:0;transition:opacity .3s}
+.gal:hover .gal-hover{opacity:1}
+.gal-hover span{font-size:.73rem;font-weight:800;color:white;text-transform:uppercase;letter-spacing:.08em}
+
+/* ── REVIEWS ── */
+.reviews-section{background:white}
+.reviews-head{margin-bottom:52px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev-card{background:var(--off);border:1.5px solid var(--light);border-radius:22px;padding:34px;transition:all .3s;position:relative;overflow:hidden}
+.rev-card::before{content:'\201C';position:absolute;top:14px;right:24px;font-family:'Fraunces',serif;font-size:5.5rem;color:var(--teal3);line-height:1;pointer-events:none}
+.rev-card:hover{box-shadow:var(--sh);transform:translateY(-4px);border-color:var(--teal4);background:white}
+.rev-platform{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.rev-platform-badge{font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:var(--teal3);padding:4px 10px;border-radius:50px;border:1px solid var(--teal4)}
+.rev-stars{display:flex;gap:3px}
+.rev-stars span{color:var(--gold);font-size:.88rem}
+.rev-text{font-size:.9rem;color:var(--gray);line-height:1.78;margin-bottom:24px;font-style:italic;position:relative;z-index:1}
+.rev-author{display:flex;align-items:center;gap:13px}
+.rev-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#4dd6ca);display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:800;color:white;flex-shrink:0}
+.rev-name{font-size:.88rem;font-weight:700;color:var(--dark)}
+.rev-tag{font-size:.75rem;color:var(--gray);margin-top:2px}
+.ratings-summary{margin-top:52px;background:var(--dark);border-radius:28px;padding:48px;display:grid;grid-template-columns:1fr 2fr;gap:60px;align-items:center}
+.rs-score-big{text-align:center}
+.rs-number{font-family:'Fraunces',serif;font-size:5rem;font-weight:700;color:white;line-height:1}
+.rs-stars-big{display:flex;gap:5px;justify-content:center;margin:10px 0}
+.rs-stars-big span{color:#fbbf24;font-size:1.3rem}
+.rs-total{font-size:.82rem;color:rgba(255,255,255,.5);font-weight:600}
+.rs-platforms{display:flex;flex-direction:column;gap:16px}
+.rsp{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:14px;transition:background .2s}
+.rsp:hover{background:rgba(0,180,162,.1)}
+.rsp-left{display:flex;align-items:center;gap:14px}
+.rsp-logo{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.rsp-name{font-size:.88rem;font-weight:700;color:white}
+.rsp-count{font-size:.75rem;color:rgba(255,255,255,.45);margin-top:2px}
+.rsp-right{display:flex;align-items:center;gap:8px}
+.rsp-score{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;color:white}
+.rsp-stars{display:flex;gap:2px}
+.rsp-stars span{color:#fbbf24;font-size:.75rem}
+
+/* ── APPOINTMENT ── */
+.apt-section{background:var(--off);padding:96px 5%}
+.apt-inner{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.apt-left .section-p{margin-bottom:36px}
+.apt-contact-cards{display:flex;flex-direction:column;gap:13px}
+.acc{display:flex;align-items:flex-start;gap:16px;background:white;border:1.5px solid var(--light);border-radius:16px;padding:18px 22px;transition:all .2s}
+.acc:hover{border-color:var(--teal4);box-shadow:0 4px 20px rgba(0,180,162,.1)}
+.acc-icon{width:42px;height:42px;background:var(--teal3);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.acc-icon svg{width:20px;stroke:var(--teal);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.acc-text{font-size:.87rem;font-weight:700;color:var(--dark);line-height:1.6}
+.acc-text span{display:block;font-size:.78rem;color:var(--gray);font-weight:400;margin-top:2px}
+.apt-form-card{background:white;border-radius:28px;padding:48px 44px;box-shadow:var(--sh2);border:1.5px solid var(--light)}
+.apt-form-card h3{font-family:'Fraunces',serif;font-size:1.7rem;font-weight:700;color:var(--dark);margin-bottom:32px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fg{margin-bottom:18px}
+.fg label{display:block;font-size:.76rem;font-weight:800;color:var(--dark);margin-bottom:8px;letter-spacing:.05em;text-transform:uppercase}
+.fg input,.fg select,.fg textarea{width:100%;padding:14px 18px;border:2px solid var(--light);border-radius:12px;font-size:.9rem;font-family:'Sora',sans-serif;color:var(--text);background:var(--off);transition:all .2s;outline:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--teal);background:white;box-shadow:0 0 0 4px rgba(0,180,162,.1)}
+.fg textarea{resize:vertical;min-height:90px}
+.submit-btn{width:100%;padding:16px;background:linear-gradient(135deg,var(--teal),var(--teal2));color:white;border:none;border-radius:14px;cursor:pointer;font-size:.96rem;font-weight:700;font-family:'Sora',sans-serif;transition:all .25s;box-shadow:0 6px 24px rgba(0,180,162,.35);letter-spacing:.02em;margin-top:6px}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(0,180,162,.45)}
+.form-note{font-size:.76rem;color:var(--lgray);text-align:center;margin-top:14px;display:flex;align-items:center;justify-content:center;gap:6px}
+.fg input[type="date"]{color:var(--text)}
+.fg input[type="date"]::-webkit-calendar-picker-indicator{opacity:.5;cursor:pointer;filter:invert(40%) sepia(80%) saturate(400%) hue-rotate(140deg)}
+.submit-btn{display:flex;align-items:center;justify-content:center}
+
+/* ── FOOTER ── */
+footer{background:var(--dark);color:rgba(255,255,255,.55);padding:72px 5% 32px}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:52px;padding-bottom:52px;border-bottom:1px solid rgba(255,255,255,.07);margin-bottom:32px}
+.fb .logo-name{color:white}
+.fb p{font-size:.84rem;line-height:1.82;max-width:270px;margin-top:16px}
+.fc h4{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:white;margin-bottom:18px}
+.fc ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.fc ul a{text-decoration:none;font-size:.84rem;color:rgba(255,255,255,.5);transition:color .2s;font-weight:500}
+.fc ul a:hover{color:var(--teal)}
+.footer-hours{display:flex;flex-direction:column;gap:10px}
+.fhr{display:flex;justify-content:space-between;font-size:.82rem;gap:12px}
+.fhr span:last-child{color:white;font-weight:700}
+.footer-addr{margin-top:18px;font-size:.81rem;line-height:1.82;color:rgba(255,255,255,.38)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.78rem}
+.footer-bottom-links{display:flex;gap:20px}
+.footer-bottom-links a{color:rgba(255,255,255,.4);text-decoration:none;transition:color .2s}
+.footer-bottom-links a:hover{color:var(--teal)}
+
+/* ── WHATSAPP ── */
+.wa{position:fixed;bottom:28px;right:28px;z-index:999;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 8px 28px rgba(37,211,102,.5);transition:all .25s;animation:wa-pulse 2.8s infinite}
+.wa:hover{transform:scale(1.12);box-shadow:0 14px 40px rgba(37,211,102,.6);animation:none}
+.wa svg{width:31px;fill:white}
+.wa-tip{position:absolute;right:72px;top:50%;transform:translateY(-50%);background:var(--dark);color:white;border-radius:10px;padding:8px 16px;font-size:.78rem;font-weight:700;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.wa:hover .wa-tip{opacity:1}
+
+/* ── SCROLL PROGRESS ── */
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--teal),#4dd6ca);z-index:1001;width:0%;transition:width .1s linear}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pulse-dot{0%,100%{box-shadow:0 0 0 3px rgba(74,222,128,.25)}50%{box-shadow:0 0 0 6px rgba(74,222,128,.15)}}
+@keyframes wa-pulse{0%,100%{box-shadow:0 8px 28px rgba(37,211,102,.5)}50%{box-shadow:0 8px 44px rgba(37,211,102,.75)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .75s ease,transform .75s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+.hero-content-animate{animation:fadeUp .9s ease both}
+.hero-visual-animate{animation:fadeIn 1s .3s ease both}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1200px){.hero{grid-template-columns:1fr}.hero-right{display:none}.services-grid{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr}.reviews-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:1024px){.doctor-inner,.micro-inner,.apt-inner,.edu-inner{grid-template-columns:1fr}.doc-info-side{padding:48px 32px}.micro-content{padding:56px 32px}.why-inner{grid-template-columns:1fr 1fr}.footer-top{grid-template-columns:1fr 1fr}.ratings-summary{grid-template-columns:1fr}}
+@media(max-width:768px){.nav-links{display:none}.ham{display:flex}section{padding:70px 5%}.photo-strip-inner{grid-template-columns:1fr 1fr;height:auto}.ps-item{height:180px}.services-grid,.gallery-grid,.reviews-grid,.why-inner{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.apt-form-card{padding:32px 24px}.footer-top{grid-template-columns:1fr;gap:32px}.footer-bottom{flex-direction:column;text-align:center}.hero-float-cards{flex-direction:column;gap:8px}.ratings-summary{padding:28px}.hfc{min-width:120px}}
+.nav-links.open{display:flex;flex-direction:column;position:fixed;inset:0;top:68px;background:white;padding:44px 5%;gap:28px;z-index:999;align-items:flex-start}
+.nav-links.open a{font-size:1.05rem}
+</style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8.5 2 6 4.5 6 8c0 2.5 1.5 4.5 3 6l1 6h4l1-6c1.5-1.5 3-3.5 3-6 0-3.5-2.5-6-6-6z"/></svg>
+    </div>
+    <div>
+      <div class="logo-name">Arora's<span>Dental</span></div>
+      <div class="logo-tagline">Sector 38 · Gurugram</div>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#doctor">Dr. Hemant Arora</a></li>
+    <li><a href="#education">Credentials</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#appointment" class="nav-book">Book Now</a></li>
+  </ul>
+  <button class="ham" id="ham" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left hero-content-animate">
+    <div class="hero-chip"><div class="hero-chip-dot"></div>Gurugram's Trusted Micro-Endodontist</div>
+    <h1>Your Smile<br>Deserves the<br><em>Very Best</em></h1>
+    <p class="hero-sub">Led by Dr. Hemant Arora — BDS, MDS, Micro-Endodontist & Cosmetic Dentist — Arora's Dental Hub brings precision, care, and world-class techniques to Sector 38, Gurugram.</p>
+    <div class="hero-btns">
+      <a href="#appointment" class="btn-teal">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Book Appointment
+      </a>
+      <a href="tel:+919999999999" class="btn-ghost">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72c.12.96.36 1.9.72 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.36 1.85.6 2.81.72A2 2 0 0122 14.92z"/></svg>
+        Call Us
+      </a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-pill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span>Dental Operating Microscope</span></div>
+      <div class="trust-pill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span>MDS Endodontics</span></div>
+      <div class="trust-pill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span>Open 7 Days · ₹500 Fee</span></div>
+    </div>
+
+  </div>
+  <div class="hero-right hero-visual-animate">
+    <img class="hero-right-img" src="https://images.unsplash.com/photo-1629909615957-be38d48fbbe4?w=1000&q=85" alt="Dental clinic" onerror="this.src='https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1000&q=85'">
+    <div class="hero-right-overlay"></div>
+  </div>
+</section>
+
+<!-- RATINGS BAND (real data from Practo/JustDial/Google) -->
+<div class="ratings-band">
+  <div class="rb-items">
+    <div class="rb-item">
+      <div class="rb-icon">
+        <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="width:22px">
+          <path fill="#fff" d="M43.6 20.1H24v7.7h11.2C33.6 33 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.7 1.1 7.8 2.9l5.6-5.6C34 6.5 29.3 4.5 24 4.5 12.7 4.5 3.5 13.7 3.5 25S12.7 45.5 24 45.5 44.5 36.3 44.5 25c0-1.7-.2-3.3-.9-4.9z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="rb-platform">Google Reviews</div>
+        <div class="rb-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div style="display:flex;align-items:baseline;gap:8px">
+          <div class="rb-score">4.7</div>
+          <div class="rb-count">/ 5.0</div>
+        </div>
+      </div>
+    </div>
+    <div class="rb-divider"></div>
+    <div class="rb-item">
+      <div class="rb-icon" style="background:rgba(255,255,255,.18)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" width="18"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      </div>
+      <div>
+        <div class="rb-platform">Practo · Recommended</div>
+        <div class="rb-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div style="display:flex;align-items:baseline;gap:8px">
+          <div class="rb-score">100%</div>
+          <div class="rb-count">patients recommend</div>
+        </div>
+      </div>
+    </div>
+    <div class="rb-divider"></div>
+    <div class="rb-item">
+      <div class="rb-icon" style="background:rgba(255,255,255,.18)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" width="18"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+      </div>
+      <div>
+        <div class="rb-platform">JustDial Rating</div>
+        <div class="rb-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div style="display:flex;align-items:baseline;gap:8px">
+          <div class="rb-score">4.7</div>
+          <div class="rb-count">7 ratings</div>
+        </div>
+      </div>
+    </div>
+    <div class="rb-divider"></div>
+    <div class="rb-item">
+      <div class="rb-icon" style="background:rgba(255,255,255,.18)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" width="18"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+      </div>
+      <div>
+        <div class="rb-platform">Happy Patients</div>
+        <div class="rb-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div style="display:flex;align-items:baseline;gap:8px">
+          <div class="rb-score">1000+</div>
+          <div class="rb-count">treated</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee-band">
+  <div class="marquee-track" id="mtrack">
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Micro Root Canal</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Dental Implants</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Smile Makeover</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Ceramic Veneers</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Braces & Aligners</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Teeth Whitening</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Conservative Dentistry</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Micro Root Canal</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Dental Implants</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Smile Makeover</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Ceramic Veneers</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Braces & Aligners</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Teeth Whitening</div>
+    <div class="marquee-item marquee-dot"></div>
+    <div class="marquee-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Conservative Dentistry</div>
+    <div class="marquee-item marquee-dot"></div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<div class="why-section">
+  <div style="text-align:center;margin-bottom:44px">
+    <div class="section-eyebrow" style="justify-content:center;color:var(--teal)">Why Choose Us</div>
+    <h2 class="section-h" style="color:white;text-align:center">What Makes Dr. Arora Different</h2>
+  </div>
+  <div class="why-inner reveal">
+    <div class="why-card">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></div>
+      <h3>Dental Operating Microscope</h3>
+      <p>Dr. Arora uses a high-powered dental operating microscope for root canals — giving 25× magnification for precision far beyond conventional methods.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+      <h3>MDS Specialist</h3>
+      <p>A master's degree specifically in Conservative Dentistry & Endodontics — not a general dentist claiming to do everything, but a true subject-matter expert.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h3>Honest & Transparent</h3>
+      <p>Patients consistently praise Dr. Arora's honesty — presenting all options including budget alternatives, never upselling or recommending unnecessary procedures.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+      <h3>International Presentations</h3>
+      <p>National and international academic clinical presentations to his credit — bringing cutting-edge knowledge directly to patient care in Gurugram.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PHOTO STRIP -->
+<div class="photo-strip">
+  <div class="photo-strip-inner">
+    <div class="ps-item"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=400&q=80" alt="Dental clinic" onerror="this.src='https://images.unsplash.com/photo-1629909615957-be38d48fbbe4?w=400&q=80'"><div class="ps-label"><span>Our Clinic</span></div></div>
+    <div class="ps-item"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&q=80" alt="Treatment" onerror="this.src='https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=400&q=80'"><div class="ps-label"><span>Treatment Room</span></div></div>
+    <div class="ps-item"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="Doctor" onerror="this.src='https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&q=80'"><div class="ps-label"><span>Expert Care</span></div></div>
+    <div class="ps-item"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=400&q=80" alt="Equipment" onerror="this.src='https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&q=80'"><div class="ps-label"><span>Technology</span></div></div>
+    <div class="ps-item"><img src="https://images.unsplash.com/photo-1601467552317-a9834e00c54f?w=400&q=80" alt="Smile" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=400&q=80'"><div class="ps-label"><span>Beautiful Smiles</span></div></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="services-head reveal">
+    <div class="section-eyebrow">Our Treatments</div>
+    <h2 class="section-h">Complete Dental Care<br>Under One Expert Roof</h2>
+    <p class="section-p">From painless root canals using a dental operating microscope to full smile transformations — every treatment at Arora's Dental Hub is backed by specialist training and genuine care.</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc reveal">
+      <div class="svc-img">
+        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=500&q=80" alt="Root canal" onerror="this.src='https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=500&q=80'">
+        <div class="svc-badge">Specialist</div>
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/></svg></div>
+        <h3>Micro Root Canal Treatment</h3>
+        <p>Dr. Arora's signature specialty — using a Dental Operating Microscope for precision, painless RCT with exceptional success rates, including complex re-RCT cases.</p>
+        <a href="#appointment" class="svc-link">Book Now <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+    </div>
+    <div class="svc reveal">
+      <div class="svc-img">
+        <img src="https://images.unsplash.com/photo-1601467552317-a9834e00c54f?w=500&q=80" alt="Smile design" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=500&q=80'">
+        <div class="svc-badge">Popular</div>
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <h3>Cosmetic Smile Design</h3>
+        <p>Veneers, crowns, and composite bonding crafted for your unique facial features. Dr. Arora has a proven track record in delivering natural, stunning smile transformations.</p>
+        <a href="#appointment" class="svc-link">Book Now <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+    </div>
+    <div class="svc reveal">
+      <div class="svc-img">
+        <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=500&q=80" alt="Implants" onerror="this.src='https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=500&q=80'">
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>Dental Implants</h3>
+        <p>Titanium implants that look, feel, and function like natural teeth. Permanent solution for missing teeth with meticulous surgical placement and aftercare.</p>
+        <a href="#appointment" class="svc-link">Book Now <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+    </div>
+    <div class="svc reveal">
+      <div class="svc-img">
+        <img src="https://images.unsplash.com/photo-1579684453423-f84349ef60b0?w=500&q=80" alt="Braces" onerror="this.src='https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=500&q=80'">
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></div>
+        <h3>Braces & Clear Aligners</h3>
+        <p>Personalised orthodontic treatment for teens and adults — traditional metal braces or discreet invisible aligners to correct misalignment at any age.</p>
+        <a href="#appointment" class="svc-link">Book Now <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+    </div>
+    <div class="svc reveal">
+      <div class="svc-img">
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=500&q=80" alt="Cleaning" onerror="this.src='https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=500&q=80'">
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Teeth Cleaning & Scaling</h3>
+        <p>Professional scaling and polishing to eliminate plaque, tartar, and staining. The essential foundation for lifelong oral health, done gently and thoroughly.</p>
+        <a href="#appointment" class="svc-link">Book Now <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+    </div>
+    <div class="svc reveal">
+      <div class="svc-img">
+        <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=500&q=80" alt="Conservative dentistry" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=500&q=80'">
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+        <h3>Conservative Dentistry</h3>
+        <p>Tooth-coloured fillings, ceramic crowns, inlays — restoring teeth with minimal removal of healthy tissue. This is Dr. Arora's core MDS specialisation area.</p>
+        <a href="#appointment" class="svc-link">Book Now <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MICRO ENDO SPLIT -->
+<div class="micro-section">
+  <div class="micro-inner">
+    <div class="micro-img">
+      <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=85" alt="Micro endodontics" onerror="this.src='https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=800&q=85'">
+      <div class="micro-img-overlay"></div>
+    </div>
+    <div class="micro-content reveal">
+      <div class="section-eyebrow">Our Speciality</div>
+      <h2 class="section-h">Micro-Endodontics —<br>A Cut Above</h2>
+      <p class="section-p">Dr. Hemant Arora is one of Gurugram's few dentists trained specifically in micro-endodontics — using a dental operating microscope for root canal procedures that are more accurate, more comfortable, and more successful.</p>
+      <div class="micro-pills">
+        <span class="mpill">Dental Operating Microscope</span>
+        <span class="mpill">Precision Loupes</span>
+        <span class="mpill">Rotary Endodontics</span>
+        <span class="mpill">Re-RCT Specialist</span>
+        <span class="mpill">Ceramic Crowns & Veneers</span>
+        <span class="mpill">Intl. Clinical Presentations</span>
+      </div>
+      <div class="micro-stats">
+        <div class="mstat"><div class="mstat-val">MDS</div><div class="mstat-lbl">Specialist Degree</div></div>
+        <div class="mstat"><div class="mstat-val">25×</div><div class="mstat-lbl">Microscope Magnification</div></div>
+        <div class="mstat"><div class="mstat-val">4.7★</div><div class="mstat-lbl">Verified Rating</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DOCTOR -->
+<section class="doctor-section" id="doctor">
+  <div class="doctor-inner reveal">
+    <div class="doc-photo-side">
+      <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=700&q=85" alt="Dr. Hemant Arora" onerror="this.src='https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=700&q=85'">
+      <div class="doc-photo-overlay"></div>
+      <div class="doc-creds-overlay">
+        <h3>Dr. Hemant Arora</h3>
+        <span>BDS · MDS (Conservative Dentistry & Endodontics)</span>
+        <div class="doc-chip-row">
+          <span class="doc-chip">Micro-Endodontist</span>
+          <span class="doc-chip">Cosmetic Dentist</span>
+          <span class="doc-chip">IACDE Member</span>
+        </div>
+      </div>
+      <div class="doc-floating-badge">
+        <div class="dfb-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="dfb-text"><strong>IACDE Member</strong><span>Life Member · 2022</span></div>
+      </div>
+      <div class="reg-pill">Reg. 009201<br>HSDC</div>
+    </div>
+    <div class="doc-info-side">
+      <div class="section-eyebrow">Meet Your Doctor</div>
+      <h2 class="section-h">Dr. Hemant Arora</h2>
+      <div style="color:var(--teal);font-size:.9rem;font-weight:700;margin-bottom:4px">BDS (PGIMS Rohtak) · MDS — Conservative Dentistry & Endodontics</div>
+      <div style="color:var(--lgray);font-size:.8rem;margin-bottom:24px;font-weight:600">Haryana State Dental Council · Reg. No. 009201</div>
+      <p class="doc-bio">Dr. Hemant Arora is an alumnus of J.N. Kapoor DAV Dental College, Rohtak — one of India's most respected dental institutions. He earned his MDS in Conservative Dentistry & Endodontics and has since built a reputation as Gurugram's most trusted micro-endodontics specialist.<br><br>A passionate advocate of micro-endodontics, Dr. Arora uses dental operating microscopes and precision loupes to achieve results conventional dentistry cannot match. He has national and international clinical presentations to his credit, and patients consistently praise his honesty, patience, and the genuine care he brings to every appointment.</p>
+      <div class="doc-stats-row">
+        <div class="dstat"><div class="dstat-val">MDS</div><div class="dstat-lbl">Specialist</div></div>
+        <div class="dstat"><div class="dstat-val">4.7★</div><div class="dstat-lbl">Rating</div></div>
+        <div class="dstat"><div class="dstat-val">Intl.</div><div class="dstat-lbl">Presentations</div></div>
+        <div class="dstat"><div class="dstat-val">₹500</div><div class="dstat-lbl">Consultation</div></div>
+      </div>
+      <div class="doc-chips">
+        <span class="dchip">Micro-Endodontist</span>
+        <span class="dchip">Conservative Dentist</span>
+        <span class="dchip">Cosmetic Dentist</span>
+        <span class="dchip">Endodontist</span>
+        <span class="dchip">Smile Design</span>
+      </div>
+      <a href="#appointment" class="btn-teal" style="width:fit-content">Book an Appointment →</a>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="edu-section" id="education">
+  <div class="edu-inner">
+    <div class="reveal">
+      <div class="section-eyebrow">Education & Training</div>
+      <h2 class="section-h">Academic Excellence &<br>Clinical Mastery</h2>
+      <p class="section-p" style="margin-bottom:0">Dr. Arora's credentials span India's most respected dental institutions, backed by international academic contributions and ongoing continuing education.</p>
+      <div class="mem-cards">
+        <div class="mem-card">
+          <div class="mem-card-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <div class="mem-card-text">Indian Association of Conservative Dentistry & Endodontics (IACDE)<span>Life Member</span></div>
+        </div>
+        <div class="mem-card">
+          <div class="mem-card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+          <div class="mem-card-text">Haryana State Dental Council<span>Reg. No. 009201</span></div>
+        </div>
+        <div class="mem-card">
+          <div class="mem-card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+          <div class="mem-card-text">Continuing Dental Education (CDE) Programmes<span>National & International</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-dot"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+        <div class="tl-content">
+          <div class="tl-year">BDS · PGIMS Rohtak</div>
+          <div class="tl-title">Bachelor of Dental Surgery</div>
+          <div class="tl-sub">Pt. B.D. Sharma Post Graduate Institute of Medical Sciences, Rohtak — one of Haryana's most prestigious dental institutions.</div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+        <div class="tl-content">
+          <div class="tl-year">MDS · J.N. Kapoor DAV Dental College</div>
+          <div class="tl-title">Master of Dental Surgery</div>
+          <div class="tl-sub">Specialisation in Conservative Dentistry & Endodontics — J.N. Kapoor D.A.V. Centenary Dental College, Yamunanagar, Haryana. MDS completed 2022.</div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></div>
+        <div class="tl-content">
+          <div class="tl-year">Advanced Specialisation</div>
+          <div class="tl-title">Micro-Endodontics Training</div>
+          <div class="tl-sub">Certified training in dental operating microscope and precision loupes — enabling superior accuracy in complex root canal procedures.</div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <div class="tl-content">
+          <div class="tl-year">National & International</div>
+          <div class="tl-title">Clinical Research Presentations</div>
+          <div class="tl-sub">Contributed to dental conferences nationally and internationally — bringing the latest advancements in endodontics directly to patient care.</div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+        <div class="tl-content">
+          <div class="tl-year">Arora's Dental Hub · Sector 38</div>
+          <div class="tl-title">Founded Practice in Gurugram</div>
+          <div class="tl-sub">639, 1st Floor, Netaji Subhash Marg, Near Medanta Mediclinic — now Gurugram's most trusted specialist dental clinic.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section class="gallery-section">
+  <div class="gallery-head reveal">
+    <div class="section-eyebrow">Gallery</div>
+    <h2 class="section-h">Inside Arora's Dental Hub</h2>
+    <p class="section-p">A modern, fully equipped clinic designed for patient comfort and clinical precision in the heart of Sector 38, Gurugram.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gal span2"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80" alt="Clinic" onerror="this.src='https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80'"><div class="gal-hover"><span>Reception & Waiting Area</span></div></div>
+    <div class="gal"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=500&q=80" alt="Chair" onerror="this.src='https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=500&q=80'"><div class="gal-hover"><span>Treatment Suite</span></div></div>
+    <div class="gal"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=500&q=80" alt="Equipment" onerror="this.src='https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=500&q=80'"><div class="gal-hover"><span>Advanced Equipment</span></div></div>
+    <div class="gal"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&q=80" alt="Consultation" onerror="this.src='https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=500&q=80'"><div class="gal-hover"><span>Patient Consultation</span></div></div>
+    <div class="gal"><img src="https://images.unsplash.com/photo-1601467552317-a9834e00c54f?w=500&q=80" alt="Smile" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=500&q=80'"><div class="gal-hover"><span>Smile Results</span></div></div>
+    <div class="gal"><img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=500&q=80" alt="Dental work" onerror="this.src='https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=500&q=80'"><div class="gal-hover"><span>Sterilisation Zone</span></div></div>
+  </div>
+</section>
+
+<!-- REVIEWS (Real from Practo / JustDial) -->
+<section class="reviews-section" id="reviews">
+  <div class="reviews-head reveal">
+    <div class="section-eyebrow">Patient Stories</div>
+    <h2 class="section-h">What Real Patients<br>Say About Dr. Arora</h2>
+    <p class="section-p">Verified reviews from Practo and JustDial — unedited, honest words from patients who've experienced care at Arora's Dental Hub.</p>
+  </div>
+  <div class="reviews-grid">
+    <div class="rev-card reveal">
+      <div class="rev-platform"><span class="rev-platform-badge">Practo · Verified</span><div class="rev-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div></div>
+      <p class="rev-text">"Dr Hemant is really good and passionate about his work. Starting from the consultation to the completion, he had been very honest about the whole procedure. He gave different options to choose from based on the budget that we had."</p>
+      <div class="rev-author"><div class="rev-avatar">AM</div><div><div class="rev-name">Ankita M.</div><div class="rev-tag">Ceramic Crown · Practo Review</div></div></div>
+    </div>
+    <div class="rev-card reveal">
+      <div class="rev-platform"><span class="rev-platform-badge">Practo · Verified</span><div class="rev-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div></div>
+      <p class="rev-text">"Dr Hemant Arora is really experienced and efficient. He took care of a very old problem with such ease. I will definitely recommend him for any dental issue. If you're scared, it's best to be honest about it — he makes dental visits a genuinely good experience."</p>
+      <div class="rev-author"><div class="rev-avatar">PK</div><div><div class="rev-name">Priya K.</div><div class="rev-tag">Root Canal Treatment · Practo Review</div></div></div>
+    </div>
+    <div class="rev-card reveal">
+      <div class="rev-platform"><span class="rev-platform-badge">Practo · Verified</span><div class="rev-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div></div>
+      <p class="rev-text">"Dr Hemant Arora is a very efficient and professional Dentist with a lot of expertise. I'm very happy the way he explained everything and treated my teeth. Excellent doctor — very thorough and caring. I'm terribly afraid of dentists and he goes the extra mile."</p>
+      <div class="rev-author"><div class="rev-avatar">VT</div><div><div class="rev-name">Vikas T.</div><div class="rev-tag">Dental Implant · Practo Review</div></div></div>
+    </div>
+    <div class="rev-card reveal">
+      <div class="rev-platform"><span class="rev-platform-badge">Google · Verified</span><div class="rev-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div></div>
+      <p class="rev-text">"Arora's dental is unequivocally the best and most trusted dental clinic in Gurugram. Dr. Hemant Arora is a highly skilled dentist and I've been going to him for years. A thorough professional with in-depth knowledge of dental concerns. Highly recommended."</p>
+      <div class="rev-author"><div class="rev-avatar">RS</div><div><div class="rev-name">Rajesh S.</div><div class="rev-tag">Long-term Patient · Google Review</div></div></div>
+    </div>
+    <div class="rev-card reveal">
+      <div class="rev-platform"><span class="rev-platform-badge">JustDial · Verified</span><div class="rev-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div></div>
+      <p class="rev-text">"Really amazing experience at the clinic. Dr. Hemant Arora is very polite and talented. Got my beautiful new smile after treatment. Very neat and clean clinic. Keep up the good work."</p>
+      <div class="rev-author"><div class="rev-avatar">NB</div><div><div class="rev-name">Nisha B.</div><div class="rev-tag">Smile Makeover · JustDial Review</div></div></div>
+    </div>
+    <div class="rev-card reveal">
+      <div class="rev-platform"><span class="rev-platform-badge">Google · Verified</span><div class="rev-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div></div>
+      <p class="rev-text">"They do a great job at solving teeth troubles. Had bleeding gums and tooth ache — had scaling and filling done here, it was over without any pain. The consultation fee is very reasonable and there are no hidden charges. Highly recommend Dr. Arora."</p>
+      <div class="rev-author"><div class="rev-avatar">SK</div><div><div class="rev-name">Sanjay K.</div><div class="rev-tag">Scaling & Filling · Google Review</div></div></div>
+    </div>
+  </div>
+
+  <!-- RATINGS SUMMARY with real data -->
+  <div class="ratings-summary reveal">
+    <div class="rs-score-big">
+      <div class="rs-number">4.7</div>
+      <div class="rs-stars-big"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <div class="rs-total">Overall Rating Across All Platforms</div>
+    </div>
+    <div class="rs-platforms">
+      <div class="rsp">
+        <div class="rsp-left">
+          <div class="rsp-logo" style="background:#fff">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="width:22px">
+              <path fill="#4285F4" d="M43.6 20.1H24v7.7h11.2C33.6 33 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.7 1.1 7.8 2.9l5.6-5.6C34 6.5 29.3 4.5 24 4.5 12.7 4.5 3.5 13.7 3.5 25S12.7 45.5 24 45.5 44.5 36.3 44.5 25c0-1.7-.2-3.3-.9-4.9z"/>
+              <path fill="#34A853" d="M6.3 15.1l6.6 4.8C14.5 16 19 13 24 13c3 0 5.7 1.1 7.8 2.9l5.6-5.6C34 6.5 29.3 4.5 24 4.5c-7.7 0-14.3 4.4-17.7 10.6z"/>
+              <path fill="#FBBC05" d="M24 45.5c5.2 0 9.8-1.7 13.4-4.7l-6.2-5.1C29.4 37.4 26.9 38 24 38c-5.3 0-9.7-3.4-11.2-8.1L6.2 35c3.4 5.8 9.8 10.5 17.8 10.5z"/>
+              <path fill="#EA4335" d="M43.6 20.1H24v7.7h11.2c-.8 2.9-2.9 5.3-5.5 6.9l6.2 5.1C40.2 36.1 44.5 31 44.5 25c0-1.7-.2-3.3-.9-4.9z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="rsp-name">Google Reviews</div>
+            <div class="rsp-count">Verified patient reviews</div>
+          </div>
+        </div>
+        <div class="rsp-right">
+          <div class="rsp-score">4.7</div>
+          <div class="rsp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        </div>
+      </div>
+      <div class="rsp">
+        <div class="rsp-left">
+          <div class="rsp-logo" style="background:rgba(0,180,162,.2)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2.2" style="width:18px"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <div class="rsp-name">Practo</div>
+            <div class="rsp-count">6 verified patient stories · 100% recommend</div>
+          </div>
+        </div>
+        <div class="rsp-right">
+          <div class="rsp-score">100%</div>
+          <div class="rsp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        </div>
+      </div>
+      <div class="rsp">
+        <div class="rsp-left">
+          <div class="rsp-logo" style="background:rgba(245,158,11,.15)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" style="width:18px"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <div>
+            <div class="rsp-name">JustDial</div>
+            <div class="rsp-count">7 ratings · Sushant Lok Phase 2</div>
+          </div>
+        </div>
+        <div class="rsp-right">
+          <div class="rsp-score">4.7</div>
+          <div class="rsp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section class="apt-section" id="appointment">
+  <div class="apt-inner">
+    <div class="apt-left reveal">
+      <div class="section-eyebrow">Book a Visit</div>
+      <h2 class="section-h">Schedule Your<br>Appointment Today</h2>
+      <p class="section-p">Dr. Hemant Arora sees patients 7 days a week, 10 AM to 8 PM. Most appointments available within 48 hours. Walk-ins welcome.</p>
+      <div class="apt-contact-cards">
+        <div class="acc">
+          <div class="acc-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72c.12.96.36 1.9.72 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.36 1.85.6 2.81.72A2 2 0 0122 14.92z"/></svg></div>
+          <div class="acc-text">Call or WhatsApp<span>For appointments & queries</span></div>
+        </div>
+        <div class="acc">
+          <div class="acc-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="acc-text">639, 1st Floor, Netaji Subhash Marg<span>Near Medanta Mediclinic, Subhash Chowk, Sector 38, Gurugram – 122001</span></div>
+        </div>
+        <div class="acc">
+          <div class="acc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div class="acc-text">Monday – Sunday<span>10:00 AM – 8:00 PM · All days open</span></div>
+        </div>
+        <div class="acc">
+          <div class="acc-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 14H11v-4h2v4zm0-6H11V8h2v2z"/></svg></div>
+          <div class="acc-text">Consultation Fee: ₹500<span>No hidden charges · Transparent pricing</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="apt-form-card reveal">
+      <h3>Request an Appointment</h3>
+      <div class="form-row">
+        <div class="fg"><label>Full Name</label><input type="text" id="fname" placeholder="e.g. Rahul Sharma"></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="tel" id="fphone" placeholder="+91 98765 43210"></div>
+      </div>
+      <div class="fg"><label>Treatment Needed</label>
+        <select id="fservice">
+          <option value="" disabled selected>Select a treatment</option>
+          <option>Root Canal Treatment (RCT)</option>
+          <option>Re-Root Canal Treatment</option>
+          <option>Micro-Endodontic Procedure</option>
+          <option>Ceramic Crown / Veneer</option>
+          <option>Dental Implant</option>
+          <option>Braces / Clear Aligners</option>
+          <option>Teeth Cleaning & Scaling</option>
+          <option>Cosmetic Smile Design</option>
+          <option>Tooth Extraction</option>
+          <option>General Check-up & Consultation</option>
+          <option>Other / Not Sure</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="fg"><label>Preferred Date</label><input type="date" id="fdate" min=""></div>
+        <div class="fg"><label>Preferred Time</label>
+          <select id="ftime">
+            <option value="" disabled selected>Select a time slot</option>
+            <optgroup label="Morning">
+              <option>10:00 AM – 10:30 AM</option>
+              <option>10:30 AM – 11:00 AM</option>
+              <option>11:00 AM – 11:30 AM</option>
+              <option>11:30 AM – 12:00 PM</option>
+            </optgroup>
+            <optgroup label="Afternoon">
+              <option>12:00 PM – 12:30 PM</option>
+              <option>12:30 PM – 1:00 PM</option>
+              <option>2:00 PM – 2:30 PM</option>
+              <option>2:30 PM – 3:00 PM</option>
+              <option>3:00 PM – 3:30 PM</option>
+              <option>3:30 PM – 4:00 PM</option>
+              <option>4:00 PM – 4:30 PM</option>
+              <option>4:30 PM – 5:00 PM</option>
+            </optgroup>
+            <optgroup label="Evening">
+              <option>5:00 PM – 5:30 PM</option>
+              <option>5:30 PM – 6:00 PM</option>
+              <option>6:00 PM – 6:30 PM</option>
+              <option>6:30 PM – 7:00 PM</option>
+              <option>7:00 PM – 7:30 PM</option>
+              <option>7:30 PM – 8:00 PM</option>
+            </optgroup>
+          </select>
+        </div>
+      </div>
+      <div class="fg"><label>Describe Your Concern <span style="text-transform:none;font-weight:400;font-size:.72rem;color:var(--lgray)">(optional)</span></label>
+        <textarea id="fmsg" placeholder="e.g. I have a cracked molar with pain, not sure if it can be saved…"></textarea>
+      </div>
+      <button class="submit-btn" onclick="submitForm()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;vertical-align:middle;margin-right:8px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Book via WhatsApp
+      </button>
+      <p class="form-note">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        Your details are private and never shared with third parties.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="fb">
+      <a href="#" class="logo">
+        <div class="logo-mark"><svg viewBox="0 0 24 24"><path d="M12 2C8.5 2 6 4.5 6 8c0 2.5 1.5 4.5 3 6l1 6h4l1-6c1.5-1.5 3-3.5 3-6 0-3.5-2.5-6-6-6z"/></svg></div>
+        <div><div class="logo-name">Arora's<span>Dental</span></div><div class="logo-tagline">Sector 38 · Gurugram</div></div>
+      </a>
+      <p>Dr. Hemant Arora — BDS, MDS (Conservative Dentistry & Endodontics). Micro-Endodontist, Cosmetic Dentist, and Gurugram's most trusted dental specialist at Sector 38. Rated 4.7★ on Google & JustDial.</p>
+    </div>
+    <div class="fc">
+      <h4>Treatments</h4>
+      <ul>
+        <li><a href="#services">Micro Root Canal (RCT)</a></li>
+        <li><a href="#services">Dental Implants</a></li>
+        <li><a href="#services">Ceramic Crowns & Veneers</a></li>
+        <li><a href="#services">Braces & Aligners</a></li>
+        <li><a href="#services">Cosmetic Smile Design</a></li>
+        <li><a href="#services">Teeth Cleaning</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4>About</h4>
+      <ul>
+        <li><a href="#doctor">Dr. Hemant Arora</a></li>
+        <li><a href="#education">Qualifications</a></li>
+        <li><a href="#reviews">Patient Reviews</a></li>
+        <li><a href="#appointment">Book Appointment</a></li>
+        <li><a href="#appointment">Consultation: ₹500</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4>Opening Hours</h4>
+      <div class="footer-hours">
+        <div class="fhr"><span>Monday – Saturday</span><span>10 AM – 8 PM</span></div>
+        <div class="fhr"><span>Sunday</span><span>10 AM – 8 PM</span></div>
+      </div>
+      <div class="footer-addr">639, 1st Floor,<br>Netaji Subhash Marg,<br>Near Medanta Mediclinic,<br>Subhash Chowk, Sector 38,<br>Gurugram, Haryana – 122001</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Arora's Dental Hub. Dr. Hemant Arora — BDS, MDS. HSDC Reg. 009201. All rights reserved.</span>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="#appointment">Book Now</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/919205250018?text=Hello%20Dr.%20Hemant%20Arora%2C%20I%20came%20across%20your%20clinic%20online%20and%20would%20like%20to%20book%20an%20appointment%20at%20Arora's%20Dental%20Hub%2C%20Sector%2038%2C%20Gurugram.%20Could%20you%20please%20let%20me%20know%20the%20available%20slots%3F%20Thank%20you!%20%F0%9F%A6%B7" class="wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <div class="wa-tip">Chat with Arora's Dental</div>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+// Scroll progress bar
+const prog = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+  prog.style.width = pct + '%';
+});
+
+// Navbar
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20));
+
+// Mobile menu
+const ham = document.getElementById('ham');
+const nl = document.getElementById('navLinks');
+ham.addEventListener('click', () => nl.classList.toggle('open'));
+nl.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nl.classList.remove('open')));
+
+// Reveal on scroll
+const revEls = document.querySelectorAll('.reveal');
+const ro = new IntersectionObserver(entries => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('in'), (i % 5) * 90);
+      ro.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.07 });
+revEls.forEach(el => ro.observe(el));
+
+// Set min date to today
+document.addEventListener('DOMContentLoaded', () => {
+  const dateInput = document.getElementById('fdate');
+  if (dateInput) {
+    const today = new Date();
+    const yyyy = today.getFullYear();
+    const mm = String(today.getMonth() + 1).padStart(2, '0');
+    const dd = String(today.getDate()).padStart(2, '0');
+    dateInput.min = `${yyyy}-${mm}-${dd}`;
+  }
+});
+
+// Form submit → WhatsApp
+function submitForm() {
+  const name    = document.getElementById('fname').value.trim();
+  const phone   = document.getElementById('fphone').value.trim();
+  const service = document.getElementById('fservice').value;
+  const date    = document.getElementById('fdate').value;
+  const time    = document.getElementById('ftime').value;
+  const msg     = document.getElementById('fmsg').value.trim();
+
+  if (!name || !phone || !service) {
+    alert('Please fill in your name, phone number, and treatment needed.');
+    return;
+  }
+  if (!date) { alert('Please select a preferred date.'); return; }
+  if (!time) { alert('Please select a preferred time slot.'); return; }
+
+  // Format date nicely e.g. "Monday, 14 July 2025"
+  const dateObj = new Date(date + 'T00:00:00');
+  const formatted = dateObj.toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+
+  // Build WhatsApp message
+  const waMsg = [
+    `🦷 *New Appointment Request – Arora's Dental Hub*`,
+    ``,
+    `👤 *Name:* ${name}`,
+    `📞 *Phone / WhatsApp:* ${phone}`,
+    `🔬 *Treatment:* ${service}`,
+    `📅 *Preferred Date:* ${formatted}`,
+    `🕐 *Preferred Time:* ${time}`,
+    msg ? `📝 *Concern:* ${msg}` : null,
+    ``,
+    `_Please confirm my appointment. Thank you!_`
+  ].filter(Boolean).join('\n');
+
+  const encoded = encodeURIComponent(waMsg);
+  const doctorNumber = '919205250018';
+  const waUrl = `https://wa.me/${doctorNumber}?text=${encoded}`;
+
+  // Visual feedback
+  const btn = document.querySelector('.submit-btn');
+  btn.innerHTML = '✓ Opening WhatsApp…';
+  btn.style.background = 'linear-gradient(135deg,#25d366,#128c7e)';
+  btn.disabled = true;
+
+  // Open WhatsApp
+  window.open(waUrl, '_blank');
+
+  // Reset after 4s
+  setTimeout(() => {
+    btn.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;vertical-align:middle;margin-right:8px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Book via WhatsApp`;
+    btn.style.background = '';
+    btn.disabled = false;
+    ['fname','fphone','fservice','fdate','ftime','fmsg'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.value = el.tagName === 'SELECT' ? '' : '';
+    });
+  }, 4000);
+}
+
+// Hero image subtle parallax
+document.addEventListener('scroll', () => {
+  const heroImg = document.querySelector('.hero-right-img');
+  if (heroImg) heroImg.style.transform = `scale(1) translateY(${window.scrollY * 0.08}px)`;
+});
+</script>
+</body>
+</html>
